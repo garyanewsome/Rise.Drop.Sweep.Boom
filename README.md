@@ -17,7 +17,7 @@ Pick a length in bars, press play (or hit a key), and three engines sweep togeth
 
 * **Riser / Downlifter**, **Transport-synced** (locks to the DAW bar grid and loops) or **MIDI-triggered** (one-shot per key; the key transposes it).
 * The drop is sample-accurate and the output is limited so stacking engines cannot clip the host.
-* Hover any control for a plain-English definition; nine factory presets plus your own (`.rdsbpreset` in `~/Library/Application Support/RDSB/Presets`).
+* Hover any control for a plain-English definition; nine factory presets plus your own (`.rdsbpreset` in `~/Library/Application Support/RDSB/Presets`). SAVE starts with the current preset's name and asks before overwriting; factory presets are saved as a copy.
 * The visualizer layers each engine's contribution in its own colour, with pump pulses, the boom tail and a live playhead.
 
 ## Architecture

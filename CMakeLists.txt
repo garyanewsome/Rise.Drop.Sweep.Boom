@@ -97,7 +97,8 @@ target_sources(RDSBTests PRIVATE
     Source/PluginEditor.cpp
 )
 target_include_directories(RDSBTests PRIVATE Source)
-target_compile_definitions(RDSBTests PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0)
+# Modal loops: the tests pump the message queue to answer the save dialogs.
+target_compile_definitions(RDSBTests PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_MODAL_LOOPS_PERMITTED=1)
 target_link_libraries(RDSBTests PRIVATE
     juce::juce_audio_utils
     juce::juce_audio_processors
