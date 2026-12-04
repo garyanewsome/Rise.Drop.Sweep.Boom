@@ -91,7 +91,8 @@ double rms(const std::vector<float>& x, int a, int b) {
 }
 
 // --- save-dialog helpers: drive the real editor without a person at the keyboard
-void pump() { juce::MessageManager::getInstance()->runDispatchLoopUntil(60); }
+// Modal callbacks are asynchronous and the first window is slow to open, so be generous.
+void pump() { juce::MessageManager::getInstance()->runDispatchLoopUntil(300); }
 
 juce::AlertWindow* openDialog() {
     return dynamic_cast<juce::AlertWindow*>(juce::ModalComponentManager::getInstance()->getModalComponent(0));
